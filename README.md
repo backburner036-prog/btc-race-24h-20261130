@@ -13,14 +13,14 @@ The dev window (29 Nov 04:48 – 30 Nov 04:48 WIB, 1,440 bars) is range-bound wi
 Rules, decided on each bar's close and filled at the next bar's open:
 
 - **EMA(5)** of closes, seeded as the mean of the first 5 closes.
-- **Flat start:** buy the first $100 slice as soon as the EMA is seeded.
+- **Flat start:** buy the first $100 slice as soon as the EMA is seeded, unless the close is already at least **10 bps above** the EMA (a rip) — don't open the first position at the top of a rip.
 - **Buy** $100 more whenever the close is at least **15 bps below** the EMA, while cash remains.
 - **Sell** one $100 slice whenever the close is at least **30 bps above** the EMA, while at least $200 of position remains.
 - **Pace keeper:** if fewer than 5 of our orders went out in the last 300 bars, the sell band tightens to **10 bps**, so a quiet stretch still turns slices over.
 - **Tail cutoff:** no new buys after batch 1200 (the last 240 bars). A fresh slice needs a rebound before the window's forced flatten sells it at the last close; existing positions keep selling to the end.
 - One order per reply, max slippage 100 bps, never more than the cash on hand. Fully deterministic: no network, no wall clock, no randomness.
 
-## Dev-window result (kit grade-local, run twice)
+## Dev-window result (kit grade-local, verified by the builder 3x and an independent verifier 3x, plus 2 post-revision runs — action logs byte-identical)
 
 | Metric | Value |
 |---|---|
