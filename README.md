@@ -30,7 +30,7 @@ Rules, decided on each bar's close and filled at the next bar's open:
 | Win rate | 100% (10/10 sells) |
 | Fees | $0.89 |
 
-Neighbouring parameters (EMA span 5–9, buy band 12–17 bps, sell band 22–30 bps) all clear +$14 to +$23, so this is a plateau, not a tuned spike. At doubled fees the same parameters still make +$21.66.
+Neighbouring parameters (EMA span 5–9, buy band 12–17 bps, sell band 22–30 bps) all clear +$14 to +$23, so this is a plateau, not a tuned spike. At doubled fees the same parameters still make +$22.10.
 
 ## Run it
 

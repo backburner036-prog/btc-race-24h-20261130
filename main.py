@@ -35,7 +35,7 @@ byte-identical): net PnL +$23.00, 20 trades, max drawdown 0.72%,
 win rate 100% (10/10 sells), fees $0.89. Neighbouring parameters
 (EMA span 5-9, buy band 12-17 bps, sell band 22-30 bps) all clear
 +$14 to +$23, so this is a plateau, not a tuned spike; at doubled
-fees the same parameters still make +$21.66.
+fees the same parameters still make +$22.10.
 
 Protocol: agent-fun/bars-replay/v1, spoken through the kit's Python shim
 (vendor/makefun_bars.py, a byte-identical copy of sdk/makefun_bars.py).
